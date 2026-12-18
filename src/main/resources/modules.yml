@@ -6,7 +6,7 @@ name: olderBoms
 groupId: io.projectreactor
 artifactId: reactor-bom
 versions:
-  - 2025.0.9
+  - 2025.0.10
 #badVersions is used as placeholder for release trains that hit EoL
 badVersions:
   - 2024.0.18
